@@ -56,3 +56,4 @@ onlyBuiltDependencies:
   - sharp
   - unrs-resolver
   - vue-demi
+trustLockfile: true
